@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+setup_*
+learn_*
+build_learn_*
+.claude/*
+.ipynb_checkpoints/
