@@ -1,6 +1,6 @@
 # EV Fleet Revenue Prediction & Chat Analytics
 
-Technical assessment: ML pipeline for next-day revenue prediction + GenAI chat assistant for fleet analytics.
+ML pipeline for next-day revenue prediction + GenAI chat assistant for fleet analytics.
 
 ## Project Structure
 
